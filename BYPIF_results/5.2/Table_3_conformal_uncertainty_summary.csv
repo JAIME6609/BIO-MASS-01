@@ -1,0 +1,2 @@
+Conformal_method,Miscoverage_alpha,Calibration_samples,Residual_quantile_q_hat,Temporal_holdout_coverage,Mean_interval_width_Mg_DM_ha,Median_shortage_probability
+Split conformal residual interval,0.1,96,2.3320081323607305,0.9583333333333334,4.664016264721461,0.002

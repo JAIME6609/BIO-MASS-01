@@ -1,0 +1,8 @@
+scenario,Predicting Switchgrass and Miscanthus Biomass Yield for Climate-Smart Bioenergy Planning
+records,480
+fields,96
+years,"[2019, 2020, 2021, 2022, 2023]"
+target,yield_t_dm_ha
+unit,Mg dry matter per hectare
+random_seed,42
+subfolders,"5.1, 5.2, and 5.3 correspond to the manuscript's Results and Analysis subsections."
